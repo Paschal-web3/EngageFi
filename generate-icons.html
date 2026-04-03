@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head><title>Icon Generator</title></head>
+<body>
+<canvas id="c16" width="16" height="16"></canvas>
+<canvas id="c48" width="48" height="48"></canvas>
+<canvas id="c128" width="128" height="128"></canvas>
+<script>
+function createIcon(size) {
+  const c = document.getElementById('c' + size);
+  const ctx = c.getContext('2d');
+  ctx.fillStyle = '#1d9bf0';
+  ctx.fillRect(0, 0, size, size);
+  ctx.fillStyle = '#ffffff';
+  ctx.font = 'bold ' + (size * 0.6) + 'px Arial';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText('X', size/2, size/2);
+  console.log('c' + size + ' toDataURL:', c.toDataURL());
+}
+createIcon(16);
+createIcon(48);
+createIcon(128);
+</script>
+</body>
+</html>

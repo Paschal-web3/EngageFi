@@ -1,0 +1,39 @@
+# Sensitive Files
+.env
+.env.local
+.env.production
+config.js
+
+# Build Artifacts
+dist/
+build/
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node Modules
+node_modules/
+
+# Chrome Extension
+*.crx
+*.pem
+*.zip
+
+# Test Files
+test-results/
+screenshots/
+
+# Temporary Files
+*.tmp
+*.temp
+.cache/
